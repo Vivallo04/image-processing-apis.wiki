@@ -4,3 +4,6 @@ Welcome to the image-processing-apis wiki!
 - Diagrama de clases
 - Algoritmo de paginacion
 - Protocolo de comunicacion cliente y servidor 
+
+**Descripcion del problema**
+a
