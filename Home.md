@@ -15,7 +15,11 @@ Desarrollar una aplicación utilizando el lenguaje de programación C++.
 
 **Objetivos específicos** 
 Aplicar conceptos de manejo de memoria. 
+
 Investigar y desarrollar una aplicación en el lenguaje de programación C++. 
+
 Implementar una solución utilizando programación orientada a objetos en C++. 
+
 Implementar una arquitectura Cliente-Servidor en C++. 
+
 Aplicar la técnica de paginación en C++ 
