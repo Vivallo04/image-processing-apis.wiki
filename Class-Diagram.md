@@ -1,1 +1,1 @@
-Class diagram image
+# Diagrama de clases
